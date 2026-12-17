@@ -5461,6 +5461,10 @@
             cellular automata using rigged configurations*.
             Preprint (2017) :arxiv:`1706.02443`
 
+[LS2026] Antoine Leudière and Renate Scheidler. 
+        *Computing submodules of points of general Drinfeld modules
+        over finite fields*. Preprint (2026), :arxiv:`2602.03803`.
+
 .. [LSS2009] \T. Lam, A. Schilling, M. Shimozono. *Schubert
              polynomials for the affine Grassmannian of the symplectic
              group*. Mathematische Zeitschrift 264(4) (2010) 765-811
